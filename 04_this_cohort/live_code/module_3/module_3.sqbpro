@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?><sqlb_project><window><main_tabs open="structure browser pragmas query" current="3"/></window><tab_structure><column_width id="0" width="300"/><column_width id="1" width="0"/><column_width id="2" width="100"/><column_width id="3" width="12168"/><column_width id="4" width="0"/><expanded_item id="0" parent="1"/><expanded_item id="1" parent="1"/><expanded_item id="2" parent="1"/><expanded_item id="3" parent="1"/><expanded_item id="4" parent="1"/></tab_structure><tab_browse><table title="market_date_info" custom_title="0" dock_id="4" table="4,16:mainmarket_date_info"/><dock_state state="000000ff00000000fd00000001000000020000054b00000386fc0100000003fb000000160064006f0063006b00420072006f00770073006500310100000000ffffffff0000000000000000fb000000160064006f0063006b00420072006f00770073006500320100000000000005360000000000000000fb000000160064006f0063006b00420072006f007700730065003401000000000000054b0000015b00ffffff0000054b0000000000000004000000040000000800000008fc00000000"/><default_encoding codec=""/><browse_table_settings><table schema="main" name="booth" show_row_id="0" encoding="" plot_x_axis="" unlock_view_pk="_rowid_" freeze_columns="0"><sort/><column_widths><column index="1" value="136"/><column index="2" value="164"/><column index="3" value="300"/><column index="4" value="108"/></column_widths><filter_values/><conditional_formats/><row_id_formats/><display_formats/><hidden_columns/><plot_y_axes/><global_filter/></table><table schema="main" name="customer_purchases" show_row_id="0" encoding="" plot_x_axis="" unlock_view_pk="_rowid_" freeze_columns="0"><sort><column index="2" mode="0"/></sort><column_widths><column index="1" value="103"/><column index="2" value="94"/><column index="3" value="118"/><column index="4" value="119"/><column index="5" value="80"/><column index="6" value="167"/><column index="7" value="155"/></column_widths><filter_values><column index="2" value="2022-04-05"/></filter_values><conditional_formats/><row_id_formats/><display_formats/><hidden_columns/><plot_y_axes/><global_filter/></table><table schema="main" name="market_date_info" show_row_id="0" encoding="" plot_x_axis="" unlock_view_pk="_rowid_" freeze_columns="0"><sort><column index="10" mode="0"/></sort><column_widths><column index="1" value="118"/><column index="2" value="111"/><column index="3" value="124"/><column index="4" value="118"/><column index="5" value="170"/><column index="6" value="161"/><column index="7" value="129"/><column index="8" value="176"/><column index="9" value="167"/><column index="10" value="172"/><column index="11" value="156"/><column index="12" value="168"/></column_widths><filter_values/><conditional_formats/><row_id_formats/><display_formats/><hidden_columns/><plot_y_axes/><global_filter/></table><table schema="main" name="product" show_row_id="0" encoding="" plot_x_axis="" unlock_view_pk="_rowid_" freeze_columns="0"><sort><column index="2" mode="0"/></sort><column_widths><column index="1" value="103"/><column index="2" value="300"/><column index="3" value="134"/><column index="4" value="191"/><column index="5" value="163"/></column_widths><filter_values/><conditional_formats/><row_id_formats/><display_formats/><hidden_columns/><plot_y_axes/><global_filter/></table><table schema="main" name="vendor_inventory" show_row_id="0" encoding="" plot_x_axis="" unlock_view_pk="_rowid_" freeze_columns="0"><sort><column index="3" mode="0"/></sort><column_widths><column index="1" value="118"/><column index="2" value="80"/><column index="3" value="97"/><column index="4" value="106"/><column index="5" value="127"/></column_widths><filter_values/><conditional_formats/><row_id_formats/><display_formats/><hidden_columns/><plot_y_axes/><global_filter/></table></browse_table_settings></tab_browse><tab_sql><sql name="COUNT*">/* MODULE 3 */
+<?xml version="1.0" encoding="UTF-8"?><sqlb_project><window><main_tabs open="structure browser pragmas query" current="3"/></window><tab_structure><column_width id="0" width="300"/><column_width id="1" width="0"/><column_width id="2" width="100"/><column_width id="3" width="12168"/><column_width id="4" width="0"/><expanded_item id="0" parent="1"/><expanded_item id="1" parent="1"/><expanded_item id="2" parent="1"/><expanded_item id="3" parent="1"/></tab_structure><tab_browse><table title="booth" custom_title="0" dock_id="4" table="4,5:mainbooth"/><dock_state state="000000ff00000000fd00000001000000020000044600000347fc0100000003fb000000160064006f0063006b00420072006f00770073006500310100000000ffffffff0000000000000000fb000000160064006f0063006b00420072006f00770073006500320100000000000005360000000000000000fb000000160064006f0063006b00420072006f00770073006500340100000000000004460000012300ffffff000004460000000000000004000000040000000800000008fc00000000"/><default_encoding codec=""/><browse_table_settings/></tab_browse><tab_sql><sql name="COUNT">/* MODULE 3 */
 /* COUNT */
 
 
@@ -37,7 +37,7 @@ FROM customer_purchases
 
 
 --------------------------------------------------------------------------------------------------------------------------------------------
-</sql><sql name="SUM_AVG*">/* MODULE 3 */
+</sql><sql name="SUM_AVG">/* MODULE 3 */
 /* SUM &amp; AVG */
 
 
@@ -63,7 +63,7 @@ INNER JOIN customer as c
 
 GROUP BY c.customer_id 
 --------------------------------------------------------------------------------------------------------------------------------------------
-</sql><sql name="MIN_MAX*">/* MODULE 3 */
+</sql><sql name="MIN_MAX">/* MODULE 3 */
 /* MIN &amp; MAX */
 
 
@@ -121,7 +121,7 @@ SELECT max(product_name)
 FROM product
 
 --------------------------------------------------------------------------------------------------------------------------------------------
-</sql><sql name="arithmitic*">/* MODULE 3 */
+</sql><sql name="arithmitic">/* MODULE 3 */
 /* Arithmitic */
 
 
@@ -144,7 +144,7 @@ SELECT * FROM vendor
 WHERE vendor_id % 3 = 2
 
 --------------------------------------------------------------------------------------------------------------------------------------------
-</sql><sql name="HAVING*">/* MODULE 3 */
+</sql><sql name="HAVING">/* MODULE 3 */
 /* HAVING */
 
 
@@ -175,7 +175,7 @@ HAVING count(product_id) BETWEEN 300 AND 500
 
 
 --------------------------------------------------------------------------------------------------------------------------------------------
-</sql><sql name="subquery_joins*">/* MODULE 3 */
+</sql><sql name="subquery_joins">/* MODULE 3 */
 /* Subquery FROM */
 
 
@@ -214,7 +214,7 @@ INNER JOIN (
 
 
 --------------------------------------------------------------------------------------------------------------------------------------------
-</sql><sql name="subquery_where*">/* MODULE 3 */
+</sql><sql name="subquery_where">/* MODULE 3 */
 /* Subquery WHERE */
 
 
@@ -253,7 +253,7 @@ WHERE product_id IN (
 
 );
 --------------------------------------------------------------------------------------------------------------------------------------------
-</sql><sql name="SQL 18*">SELECT * from new_new_vendor_inventory</sql><sql name="temp_table*">/* MODULE 3 */
+</sql><sql name="SQL 18">SELECT * from new_new_vendor_inventory</sql><sql name="temp_table">/* MODULE 3 */
 /* Temp Tables */
 
 
@@ -285,23 +285,50 @@ FROM temp.new_vendor_inventory
 
 
 --------------------------------------------------------------------------------------------------------------------------------------------
-</sql><sql name="CTE">/* MODULE 3 */
+</sql><sql name="CTE*">/* MODULE 3 */
 /* Common Table Expression (CTE) */
 
 
 /* 1. Calculate sales per vendor per day */
+;WITH vendor_daily_sales AS (
 SELECT 
+md.market_date
+,market_day
+,market_week
+,market_year
+,vendor_name
+,SUM(quantity*cost_per_quantity) as sales
 
+FROM customer_purchases as cp
+INNER JOIN market_date_info as md
+	on cp.market_date = md.market_date
+INNER JOIN vendor as v
+	on v.vendor_id = cp.vendor_id
+	
+GROUP BY md.market_date, v.vendor_id
+)
 
-
+-- add some other CTE
+, name_of_the_other_CTE AS
+(
+SELECT * FROM product
+)
 
 
 /* ... re-aggregate the daily sales for each WEEK instead now  */
+SELECT
+market_year
+,market_week
+,vendor_name
+,SUM(sales)
 
+FROM vendor_daily_sales
 
-
+GROUP BY market_year
+, market_week
+, vendor_name
 --------------------------------------------------------------------------------------------------------------------------------------------
-</sql><sql name="dates">/* MODULE 3 */
+</sql><sql name="dates*">/* MODULE 3 */
 /* Date functions */
 
 
@@ -309,7 +336,49 @@ SELECT
 SELECT 
 
 
+/* 2. strftime */a/* MODULE 3 */
+/* Date functions */
+
+
+/* 1. now */
+SELECT 
+DATE('now','localtime')
+,DATETIME('now') as [UTC-now]
+
 /* 2. strftime */
+,strftime('%Y/%m', 'now') as year_month
+,strftime('%Y %m %d','now','+50 days') as the_future;
+
+SELECT DISTINCT
+market_date
+,strftime('%m-%d-%Y', market_date, '+30 days', '-1 year') as the_past
+
+FROM market_date_info;
+
+
+/* 3. adding dates, e.g. last date of the month */
+SELECT 
+market_date
+,DATE(market_date, 'start of month', '-1 day') as end_of_the_prev_month
+,DATE(market_date,'start of month','-1 day','start of month') as start_of_the_prev_month
+
+FROM market_date_info;
+
+
+
+/* 4. difference between dates, 
+ a. number of days between now and each market_date
+ b. number of YEARS between now and market_date
+ c. number of HOURS bewtween now and market_date
+ */
+ 
+ SELECT market_date
+ ,julianday('now') - julianday(market_date) as daysbetweenmarketdate
+ ,(julianday('now') - julianday(market_date)) / 365.25 as yearsbetweenmarketdate
+ ,(julianday('now') - julianday(market_date)) * 24 as hrsbetweenmarketdate
+ 
+ FROM market_date_info
+
 
 
 
