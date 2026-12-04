@@ -174,13 +174,7 @@ HINT: If you don't specify a WHERE clause, you are going to have a bad time.*/
 
 
 -- UPDATE
-/* 1.We want to add the current_quantity to the product_units table. 
-First, add a new column, current_quantity to the table using the following syntax.
-
-ALTER TABLE product_units
-ADD current_quantity INT;
-
-Then, using UPDATE, change the current_quantity equal to the last quantity value from the vendor_inventory details.
+/* 1. Use UPDATE to set current_quantity to the last quantity value from the vendor_inventory details.
 
 HINT: This one is pretty hard. 
 First, determine how to get the "last" quantity per product. 
@@ -190,9 +184,11 @@ Finally, make sure you have a WHERE statement to update the right row,
 	you'll need to use product_units.product_id to refer to the correct row within the product_units table. 
 When you have all of these components, you can run the update statement. */
 --QUERY 12
+-- Run this line once. If the column already exists, skip it.
+ALTER TABLE product_units ADD current_quantity INT;
 
-
-
+-- Write your UPDATE below. To test again, select and run only your UPDATE.
+-- Keep both statements in your answer.
 
 --END QUERY
 

@@ -164,13 +164,9 @@ Steps to complete this part of the assignment:
 <div align="center">-</div>
 
 #### UPDATE
-1. We want to add the current_quantity to the product_units table. First, add a new column, `current_quantity` to the table using the following syntax.
-```
-ALTER TABLE product_units
-ADD current_quantity INT;
-```
-
-Then, using `UPDATE`, change the current_quantity equal to the **last** `quantity` value from the vendor_inventory details. 
+1. Run the provided `ALTER TABLE` in Query 12 once. If `current_quantity` already exists, skip this step.
+2. Write your `UPDATE` below it to set `current_quantity` to the **last** `quantity` from `vendor_inventory`. To test again, select and run only your `UPDATE`.
+3. Keep both statements in your Query 12 answer.
 
 **HINT**: This one is pretty hard. First, determine how to get the "last" quantity per product. Second, coalesce null values to 0 (if you don't have null values, figure out how to rearrange your query so you do.) Third, `SET current_quantity = (...your select statement...)`, remembering that WHERE can only accommodate one column. Finally, make sure you have a WHERE statement to update the right row, you'll need to use `product_units.product_id` to refer to the correct row within the product_units table. When you have all of these components, you can run the update statement.
 *** 
